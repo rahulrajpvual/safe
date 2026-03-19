@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">सेफपॉकेट</string>
+
+    <string name="nav_home">होम</string>
+    <string name="nav_map">मैप</string>
+    <string name="nav_settings">सेटिंग्स</string>
+    <string name="nav_reports">रिपोर्ट्स</string>
+
+    <string name="safe_mode_on">सेफ मोड: चालू</string>
+    <string name="safe_mode_off">सेफ मोड: बंद</string>
+    <string name="safe_mode_active_title">सेफ मोड सक्रिय</string>
+    <string name="safe_mode_active_subtitle">चोरी का पता लगाने की निगरानी चल रही है</string>
+    <string name="safe_mode_inactive_title">सेफ मोड निष्क्रिय</string>
+    <string name="safe_mode_inactive_subtitle">सुरक्षा चालू करने के लिए नीचे टैप करें</string>
+
+    <string name="main_dashboard_title">सुरक्षा डैशबोर्ड</string>
+    <string name="main_dashboard_subtitle">मोबाइल चोरी की रियल-टाइम निगरानी</string>
+    <string name="main_protection_status">सुरक्षा स्थिति</string>
+    <string name="main_system_health">सिस्टम हेल्थ</string>
+    <string name="main_accelerometer_monitoring">एक्सेलेरोमीटर मॉनिटरिंग</string>
+    <string name="main_ml_detection_system">एमएल डिटेक्शन सिस्टम</string>
+    <string name="main_health_active">सक्रिय</string>
+    <string name="main_health_ready">तैयार</string>
+    <string name="main_debug_log_placeholder">डिबग लॉग...</string>
+
+    <string name="theft_drill_button">चोरी ड्रिल (यथार्थवादी सिमुलेशन)</string>
+    <string name="drill_phase_1">चोरी ड्रिल चल रही है: पकड़ - दौड़ - डिस्कनेक्ट</string>
+    <string name="drill_phase_2">ड्रिल चरण 2: तेज गति पैटर्न मिला</string>
+    <string name="drill_phase_3">ड्रिल चरण 3: आपातकालीन अलर्ट शुरू</string>
+
+    <string name="map_title">चोरी जोखिम मैप</string>
+    <string name="map_subtitle">लाइव घटनाएं और क्षेत्र-स्तरीय जोखिम संकेतक</string>
+    <string name="map_risk_zones">जोखिम क्षेत्र</string>
+    <string name="map_high_risk">उच्च जोखिम</string>
+    <string name="map_medium_risk">मध्यम जोखिम</string>
+    <string name="map_low_risk">कम जोखिम</string>
+
+    <string name="theft_detected_title">चोरी का पता चला</string>
+    <string name="theft_detected_message">असामान्य गति पैटर्न मिला\n\nडिवाइस सुरक्षित कर दिया गया\nआपातकालीन प्रक्रिया शुरू</string>
+    <string name="alert_delivery_preparing">विश्वसनीय संपर्क अलर्ट तैयार हो रहा है...</string>
+    <string name="alert_delivery_sending">विश्वसनीय संपर्कों को अलर्ट भेजा जा रहा है...</string>
+    <string name="alert_delivery_status_with_code">%1$s | एक्सेस कोड: %2$s</string>
+
+    <string name="view_report">घटना रिपोर्ट देखें</string>
+    <string name="dismiss">बंद करें</string>
+
+    <string name="report_title">घटना रिपोर्ट</string>
+    <string name="report_subtitle">शेयर और आपातकालीन कार्रवाई के साथ फॉरेंसिक स्नैपशॉट</string>
+    <string name="report_detection_log">डिटेक्शन लॉग</string>
+    <string name="report_content_placeholder">रिपोर्ट यहां लोड होगी...</string>
+    <string name="report_alert_emergency_contact">आपातकालीन संपर्क को अलर्ट करें</string>
+    <string name="copy_report">रिपोर्ट कॉपी करें</string>
+    <string name="share_report">रिपोर्ट शेयर करें</string>
+    <string name="return_home">होम पर लौटें</string>
+    <string name="report_clipboard_label">सेफपॉकेट रिपोर्ट</string>
+    <string name="report_share_chooser">घटना रिपोर्ट शेयर करें</string>
+    <string name="report_copied">रिपोर्ट क्लिपबोर्ड में कॉपी हो गई</string>
+
+    <string name="settings_title">सेटिंग्स</string>
+    <string name="settings_subtitle">अपनी दिनचर्या के अनुसार डिटेक्शन और अलर्ट सेट करें</string>
+    <string name="settings_section_alerts">अलर्ट्स</string>
+    <string name="settings_vibration">वाइब्रेशन</string>
+    <string name="settings_vibration_desc">एकाधिक वाइब्रेशन पैटर्न</string>
+    <string name="settings_alarm_sound">अलार्म साउंड</string>
+    <string name="settings_alarm_sound_desc">तेज आपातकालीन अलर्ट ध्वनि</string>
+    <string name="settings_section_detection">डिटेक्शन</string>
+    <string name="settings_sensitivity">संवेदनशीलता</string>
+    <string name="settings_sensitivity_desc">उच्च मान तेजी से प्रतिक्रिया देते हैं, पर गलत अलर्ट बढ़ सकते हैं</string>
+    <string name="settings_section_language">भाषा</string>
+    <string name="settings_app_language">ऐप भाषा</string>
+    <string name="settings_apply_language">भाषा लागू करें</string>
+    <string name="settings_section_trusted_contacts">विश्वसनीय संपर्क</string>
+    <string name="settings_friend_name_label">अलर्ट में दिखने वाला दोस्त का नाम</string>
+    <string name="settings_friend_name_hint">राहुल</string>
+    <string name="settings_contacts_label">विश्वसनीय संपर्क नंबर (कॉमा या नई लाइन)</string>
+    <string name="settings_contacts_hint">+15551234567\n+919876543210</string>
+    <string name="settings_access_code_label">7 अंकों का दोस्त एक्सेस कोड</string>
+    <string name="settings_access_code_hint">1234567</string>
+    <string name="settings_generate">जेनरेट</string>
+    <string name="settings_twilio_sid_label">ट्विलियो अकाउंट SID</string>
+    <string name="settings_twilio_sid_hint">ACxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx</string>
+    <string name="settings_twilio_token_label">ट्विलियो ऑथ टोकन / कोड</string>
+    <string name="settings_twilio_token_hint">ऑथ टोकन</string>
+    <string name="settings_twilio_from_label">ट्विलियो From नंबर (E.164)</string>
+    <string name="settings_twilio_from_hint">+15551230000</string>
+    <string name="settings_save_contacts_twilio">संपर्क सेव करें</string>
+    <string name="settings_section_feature_access">फीचर एक्सेस</string>
+    <string name="settings_risk_map">जोखिम मैप</string>
+    <string name="settings_risk_map_desc">चोरी घटनाएं और ज़ोन ओवरले दिखाएं</string>
+    <string name="settings_notifications">सूचनाएं</string>
+    <string name="settings_notifications_desc">चेतावनी और आपातकालीन अपडेट भेजें</string>
+
+    <string name="settings_vibration_enabled">वाइब्रेशन चालू</string>
+    <string name="settings_vibration_disabled">वाइब्रेशन बंद</string>
+    <string name="settings_sound_enabled">साउंड चालू</string>
+    <string name="settings_sound_disabled">साउंड बंद</string>
+    <string name="settings_language_updated">भाषा अपडेट: %1$s</string>
+    <string name="settings_access_code_error">एक्सेस कोड ठीक 7 अंकों का होना चाहिए</string>
+    <string name="settings_saved">इमरजेंसी अलर्ट सेटिंग्स सेव हो गईं</string>
+</resources>

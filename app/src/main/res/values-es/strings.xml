@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SafePocket</string>
+    <string name="safe_mode_on">Modo seguro: ACTIVADO</string>
+    <string name="safe_mode_off">Modo seguro: DESACTIVADO</string>
+    <string name="safe_mode_active_title">Modo seguro activo</string>
+    <string name="safe_mode_active_subtitle">La deteccion de robo esta ejecutandose continuamente</string>
+    <string name="safe_mode_inactive_title">Modo seguro inactivo</string>
+    <string name="safe_mode_inactive_subtitle">Toca abajo para activar la proteccion al instante</string>
+    <string name="theft_drill_button">Simulacro de robo (simulacion realista)</string>
+    <string name="drill_phase_1">Simulacro: agarre - carrera - desconexion</string>
+    <string name="drill_phase_2">Fase 2: patron de movimiento rapido detectado</string>
+    <string name="drill_phase_3">Fase 3: activando alerta de emergencia</string>
+</resources>

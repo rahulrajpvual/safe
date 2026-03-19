@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">安全口袋</string>
+
+    <string name="nav_home">主页</string>
+    <string name="nav_map">地图</string>
+    <string name="nav_settings">设置</string>
+    <string name="nav_reports">报告</string>
+
+    <string name="safe_mode_on">安全模式：开启</string>
+    <string name="safe_mode_off">安全模式：关闭</string>
+    <string name="safe_mode_active_title">安全模式已启用</string>
+    <string name="safe_mode_active_subtitle">防盗检测正在持续运行</string>
+    <string name="safe_mode_inactive_title">安全模式未启用</string>
+    <string name="safe_mode_inactive_subtitle">点击下方立即开启防盗保护</string>
+
+    <string name="main_dashboard_title">防护仪表盘</string>
+    <string name="main_dashboard_subtitle">手机盗抢实时监控</string>
+    <string name="main_protection_status">防护状态</string>
+    <string name="main_system_health">系统健康</string>
+    <string name="main_accelerometer_monitoring">加速度计监控</string>
+    <string name="main_ml_detection_system">机器学习检测系统</string>
+    <string name="main_health_active">运行中</string>
+    <string name="main_health_ready">就绪</string>
+    <string name="main_debug_log_placeholder">调试日志...</string>
+
+    <string name="theft_drill_button">防盗演练（真实模拟）</string>
+    <string name="drill_phase_1">演练进行中：抢夺 - 奔跑 - 断连</string>
+    <string name="drill_phase_2">演练阶段2：检测到快速运动模式</string>
+    <string name="drill_phase_3">演练阶段3：触发紧急告警</string>
+
+    <string name="map_title">盗抢风险地图</string>
+    <string name="map_subtitle">实时事件与分区风险指示</string>
+    <string name="map_risk_zones">风险区域</string>
+    <string name="map_high_risk">高风险</string>
+    <string name="map_medium_risk">中风险</string>
+    <string name="map_low_risk">低风险</string>
+
+    <string name="theft_detected_title">检测到盗抢</string>
+    <string name="theft_detected_message">检测到异常运动模式\n\n设备已被保护\n紧急流程已启动</string>
+    <string name="alert_delivery_preparing">正在准备可信联系人告警...</string>
+    <string name="alert_delivery_sending">正在向可信联系人发送告警...</string>
+    <string name="alert_delivery_status_with_code">%1$s | 访问码：%2$s</string>
+
+    <string name="view_report">查看事件报告</string>
+    <string name="dismiss">关闭</string>
+
+    <string name="report_title">事件报告</string>
+    <string name="report_subtitle">包含分享与紧急操作的取证快照</string>
+    <string name="report_detection_log">检测日志</string>
+    <string name="report_content_placeholder">报告将在此显示...</string>
+    <string name="report_alert_emergency_contact">提醒紧急联系人</string>
+    <string name="copy_report">复制报告</string>
+    <string name="share_report">分享报告</string>
+    <string name="return_home">返回主页</string>
+    <string name="report_clipboard_label">SafePocket 报告</string>
+    <string name="report_share_chooser">分享事件报告</string>
+    <string name="report_copied">报告已复制到剪贴板</string>
+
+    <string name="settings_title">设置</string>
+    <string name="settings_subtitle">根据你的日常习惯调整检测与告警</string>
+    <string name="settings_section_alerts">告警</string>
+    <string name="settings_vibration">震动</string>
+    <string name="settings_vibration_desc">多种震动模式</string>
+    <string name="settings_alarm_sound">告警声音</string>
+    <string name="settings_alarm_sound_desc">高分贝告警音</string>
+    <string name="settings_section_detection">检测</string>
+    <string name="settings_sensitivity">灵敏度</string>
+    <string name="settings_sensitivity_desc">数值越高响应越快，但误报可能增加</string>
+    <string name="settings_section_language">语言</string>
+    <string name="settings_app_language">应用语言</string>
+    <string name="settings_apply_language">应用语言</string>
+    <string name="settings_section_trusted_contacts">可信联系人</string>
+    <string name="settings_friend_name_label">告警中显示的好友姓名</string>
+    <string name="settings_friend_name_hint">Rahul</string>
+    <string name="settings_contacts_label">可信联系人号码（逗号或换行分隔）</string>
+    <string name="settings_contacts_hint">+15551234567\n+919876543210</string>
+    <string name="settings_access_code_label">7位好友访问码</string>
+    <string name="settings_access_code_hint">1234567</string>
+    <string name="settings_generate">生成</string>
+    <string name="settings_twilio_sid_label">Twilio 账户 SID</string>
+    <string name="settings_twilio_sid_hint">ACxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx</string>
+    <string name="settings_twilio_token_label">Twilio 认证令牌 / 代码</string>
+    <string name="settings_twilio_token_hint">认证令牌</string>
+    <string name="settings_twilio_from_label">Twilio 发送号码（E.164）</string>
+    <string name="settings_twilio_from_hint">+15551230000</string>
+    <string name="settings_save_contacts_twilio">保存联系人</string>
+    <string name="settings_section_feature_access">功能访问</string>
+    <string name="settings_risk_map">风险地图</string>
+    <string name="settings_risk_map_desc">显示盗抢事件与区域叠加层</string>
+    <string name="settings_notifications">通知</string>
+    <string name="settings_notifications_desc">推送预警和紧急更新</string>
+
+    <string name="settings_vibration_enabled">震动已开启</string>
+    <string name="settings_vibration_disabled">震动已关闭</string>
+    <string name="settings_sound_enabled">声音已开启</string>
+    <string name="settings_sound_disabled">声音已关闭</string>
+    <string name="settings_language_updated">语言已更新为 %1$s</string>
+    <string name="settings_access_code_error">访问码必须正好 7 位数字</string>
+    <string name="settings_saved">紧急告警设置已保存</string>
+</resources>

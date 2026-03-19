@@ -1,0 +1,48 @@
+<svg width="1280" height="760" viewBox="0 0 1280 760" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">SafePocket Dashboard Preview</title>
+  <desc id="desc">Illustrated preview of home dashboard cards and graph panels.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f2f8fc"/>
+      <stop offset="100%" stop-color="#d9edf8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="760" fill="url(#bg)"/>
+
+  <rect x="44" y="30" width="1192" height="82" rx="18" fill="#0d3144"/>
+  <text x="82" y="82" font-size="34" font-family="Segoe UI, Arial, sans-serif" fill="#ffffff">SafePocket Home Dashboard</text>
+
+  <rect x="44" y="138" width="384" height="160" rx="16" fill="#18c98f"/>
+  <text x="74" y="192" font-size="28" font-family="Segoe UI, Arial, sans-serif" fill="#052a1e">Safe Mode: ON</text>
+  <text x="74" y="228" font-size="22" font-family="Segoe UI, Arial, sans-serif" fill="#052a1e">Temporal confidence: 0.84</text>
+  <text x="74" y="260" font-size="22" font-family="Segoe UI, Arial, sans-serif" fill="#052a1e">Suppressed spikes: 5</text>
+
+  <rect x="448" y="138" width="384" height="160" rx="16" fill="#69b7ff"/>
+  <text x="478" y="192" font-size="28" font-family="Segoe UI, Arial, sans-serif" fill="#0c2a44">Commander Status</text>
+  <text x="478" y="228" font-size="21" font-family="Segoe UI, Arial, sans-serif" fill="#0c2a44">Situation: MODERATE_ANOMALY</text>
+  <text x="478" y="260" font-size="21" font-family="Segoe UI, Arial, sans-serif" fill="#0c2a44">Containment: enabled</text>
+
+  <rect x="852" y="138" width="384" height="160" rx="16" fill="#ffc66f"/>
+  <text x="882" y="192" font-size="28" font-family="Segoe UI, Arial, sans-serif" fill="#4f2d00">BEN Assessment</text>
+  <text x="882" y="228" font-size="21" font-family="Segoe UI, Arial, sans-serif" fill="#4f2d00">Risk: Medium</text>
+  <text x="882" y="260" font-size="21" font-family="Segoe UI, Arial, sans-serif" fill="#4f2d00">Action: keep tracking live</text>
+
+  <rect x="44" y="324" width="790" height="186" rx="16" fill="#ffffff" stroke="#a7c7dc"/>
+  <text x="74" y="366" font-size="27" font-family="Segoe UI, Arial, sans-serif" fill="#0d3144">Accelerometer and Gyroscope Graphs</text>
+  <polyline points="74,468 154,438 234,448 314,390 394,416 474,364 554,404 634,352 714,372 794,340" fill="none" stroke="#1a9dff" stroke-width="4"/>
+  <polyline points="74,488 154,474 234,500 314,460 394,472 474,430 554,446 634,426 714,434 794,410" fill="none" stroke="#f65f6c" stroke-width="4"/>
+
+  <rect x="852" y="324" width="384" height="186" rx="16" fill="#ffffff" stroke="#a7c7dc"/>
+  <text x="882" y="366" font-size="27" font-family="Segoe UI, Arial, sans-serif" fill="#0d3144">System Health</text>
+  <text x="882" y="404" font-size="22" font-family="Segoe UI, Arial, sans-serif" fill="#0d3144">Battery 78%</text>
+  <rect x="1032" y="388" width="170" height="22" rx="11" fill="#dbe8f1"/>
+  <rect x="1032" y="388" width="132" height="22" rx="11" fill="#24c08a"/>
+  <text x="882" y="444" font-size="22" font-family="Segoe UI, Arial, sans-serif" fill="#0d3144">Network 82%</text>
+  <rect x="1032" y="428" width="170" height="22" rx="11" fill="#dbe8f1"/>
+  <rect x="1032" y="428" width="140" height="22" rx="11" fill="#4da4ff"/>
+
+  <rect x="44" y="536" width="1192" height="182" rx="16" fill="#0d3144"/>
+  <text x="74" y="588" font-size="30" font-family="Segoe UI, Arial, sans-serif" fill="#ffffff">Decision Pipeline</text>
+  <text x="74" y="628" font-size="23" font-family="Segoe UI, Arial, sans-serif" fill="#d4ecff">Sensors -> Temporal Signature -> Commander/BEN -> Twilio + Map + Supabase</text>
+  <text x="74" y="664" font-size="23" font-family="Segoe UI, Arial, sans-serif" fill="#d4ecff">This README visual is generated inside the repository as SVG assets.</text>
+</svg>

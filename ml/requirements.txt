@@ -1,0 +1,14 @@
+# SafePocket ML Training Requirements
+
+# Core ML libraries
+numpy==1.24.3
+pandas==2.0.3
+scikit-learn==1.3.0
+
+# Optional: For TensorFlow Lite conversion
+tensorflow==2.13.0  # Large download (~500MB), optional
+onnx==1.14.0        # Optional, for model debugging
+skl2onnx==1.14.0    # Optional, sklearn to ONNX converter
+
+# Utilities
+matplotlib==3.7.2   # For visualization (optional)

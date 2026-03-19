@@ -1,0 +1,40 @@
+# SafePocket .gitignore
+# Gradle
+.gradle/
+build/
+gradle/
+gradlew
+gradlew.bat
+
+# Android Studio
+.idea/
+*.iml
+*.iws
+*.ipr
+*.apk
+*.ap_
+*.dex
+*.class
+
+# Local configuration
+local.properties
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Build outputs
+*.o
+*.a
+*.so
+*.dylib
+
+# Binaries
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Dependencies
+libs/
+.m2/

@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/oneui_alert_bg_gradient">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:paddingLeft="22dp"
+        android:paddingTop="18dp"
+        android:paddingRight="22dp"
+        android:paddingBottom="22dp">
+
+        <View
+            android:layout_width="12dp"
+            android:layout_height="12dp"
+            android:background="@drawable/pulsing_dot"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="28dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center_horizontal">
+
+            <ImageView
+                android:id="@+id/lockIcon"
+                android:layout_width="84dp"
+                android:layout_height="84dp"
+                android:layout_marginBottom="20dp"
+                android:contentDescription="Alert icon"
+                android:src="@drawable/ic_lock"
+                app:tint="@color/white" />
+
+            <TextView
+                android:id="@+id/alertTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/theft_detected_title"
+                android:textSize="40sp"
+                android:textStyle="bold"
+                android:textColor="@color/white"
+                android:gravity="center"
+                android:layout_marginBottom="12dp" />
+
+            <TextView
+                android:id="@+id/alertMessage"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/theft_detected_message"
+                android:textSize="17sp"
+                android:textColor="@color/white"
+                android:gravity="center"
+                android:lineSpacingExtra="6dp"
+                android:alpha="0.93" />
+
+            <TextView
+                android:id="@+id/deliveryStatusText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:gravity="center"
+                android:text="@string/alert_delivery_preparing"
+                android:textColor="@color/white"
+                android:textSize="14sp"
+                android:alpha="0.9" />
+        </LinearLayout>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/viewReportButton"
+            style="@style/OneUIButton"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="@string/view_report"
+            android:textColor="@color/oneui_error"
+            app:backgroundTint="@color/white"
+            app:cornerRadius="28dp"
+            android:layout_marginBottom="10dp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/dismissButton"
+            style="@style/OneUIButton"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="@string/dismiss"
+            android:textColor="@color/white"
+            app:backgroundTint="#26FFFFFF"
+            app:strokeColor="@color/white"
+            app:strokeWidth="1dp"
+            app:cornerRadius="28dp" />
+
+    </LinearLayout>
+
+</FrameLayout>

@@ -1,0 +1,105 @@
+{
+  "model_type": "extra_trees_balanced",
+  "input_features": 120,
+  "output_classes": 2,
+  "class_names": [
+    "Normal",
+    "Snatch"
+  ],
+  "cross_validation": {
+    "rf_balanced_depth14": {
+      "cv_roc_auc_mean": 0.9964337499999999,
+      "cv_roc_auc_std": 0.000967427322851659
+    },
+    "rf_wide": {
+      "cv_roc_auc_mean": 0.9973912500000001,
+      "cv_roc_auc_std": 0.0007151988359889357
+    },
+    "extra_trees_balanced": {
+      "cv_roc_auc_mean": 0.999748125,
+      "cv_roc_auc_std": 0.00023244286932490253
+    }
+  },
+  "metrics": {
+    "train_accuracy_default_threshold": 1.0,
+    "test_accuracy_default_threshold": 0.985,
+    "test_accuracy_best_threshold": 0.996,
+    "roc_auc": 0.999908,
+    "pr_auc": 0.9999086009751353,
+    "best_threshold": 0.5773809523809526,
+    "n_samples_train": 4000,
+    "n_samples_test": 1000,
+    "confusion_matrix_default": [
+      [
+        485,
+        15
+      ],
+      [
+        0,
+        500
+      ]
+    ],
+    "confusion_matrix_best_threshold": [
+      [
+        499,
+        1
+      ],
+      [
+        3,
+        497
+      ]
+    ],
+    "top_features": [
+      {
+        "feature_index": 116,
+        "importance": 0.043205893943427255
+      },
+      {
+        "feature_index": 110,
+        "importance": 0.027101700062565237
+      },
+      {
+        "feature_index": 86,
+        "importance": 0.022586396039565953
+      },
+      {
+        "feature_index": 104,
+        "importance": 0.02256253480537042
+      },
+      {
+        "feature_index": 80,
+        "importance": 0.01962170835044375
+      },
+      {
+        "feature_index": 98,
+        "importance": 0.015792364766802416
+      },
+      {
+        "feature_index": 74,
+        "importance": 0.015255616226185747
+      },
+      {
+        "feature_index": 78,
+        "importance": 0.01446169974773227
+      },
+      {
+        "feature_index": 68,
+        "importance": 0.014364035408692546
+      },
+      {
+        "feature_index": 79,
+        "importance": 0.01395872134210801
+      },
+      {
+        "feature_index": 82,
+        "importance": 0.013936410327990324
+      },
+      {
+        "feature_index": 92,
+        "importance": 0.01297463122501405
+      }
+    ]
+  },
+  "training_date": "2026-03-19T08:52:46.602409",
+  "notes": "Selected by 5-fold ROC-AUC from multiple tree models."
+}

@@ -1,0 +1,56 @@
+<svg width="1280" height="640" viewBox="0 0 1280 640" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">SafePocket Hero Banner</title>
+  <desc id="desc">Visual banner showing theft detection, AI reasoning, and response flow.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0a1f2e"/>
+      <stop offset="55%" stop-color="#0f4a63"/>
+      <stop offset="100%" stop-color="#19a77b"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.19"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.07"/>
+    </linearGradient>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="8"/>
+    </filter>
+  </defs>
+
+  <rect x="0" y="0" width="1280" height="640" fill="url(#bg)"/>
+  <circle cx="1080" cy="120" r="180" fill="#5ce0b2" opacity="0.18" filter="url(#soft)"/>
+  <circle cx="190" cy="550" r="220" fill="#74d7ff" opacity="0.16" filter="url(#soft)"/>
+
+  <rect x="70" y="78" width="760" height="488" rx="28" fill="url(#card)" stroke="#c9f4ff" stroke-opacity="0.35"/>
+
+  <text x="112" y="156" font-size="26" font-family="Segoe UI, Arial, sans-serif" fill="#c4f6ff">SAFEPOCKET</text>
+  <text x="112" y="220" font-size="56" font-weight="700" font-family="Segoe UI, Arial, sans-serif" fill="#ffffff">Real-time Theft Detection</text>
+  <text x="112" y="270" font-size="34" font-family="Segoe UI, Arial, sans-serif" fill="#d3f7ff">Temporal Motion Signature + Explainable AI</text>
+
+  <rect x="112" y="318" width="222" height="54" rx="27" fill="#1be49d"/>
+  <text x="148" y="353" font-size="24" font-weight="700" font-family="Segoe UI, Arial, sans-serif" fill="#07342d">PREVENTION</text>
+  <rect x="352" y="318" width="206" height="54" rx="27" fill="#7ed7ff"/>
+  <text x="392" y="353" font-size="24" font-weight="700" font-family="Segoe UI, Arial, sans-serif" fill="#0a2b47">PROTECTION</text>
+  <rect x="575" y="318" width="184" height="54" rx="27" fill="#ffd17c"/>
+  <text x="620" y="353" font-size="24" font-weight="700" font-family="Segoe UI, Arial, sans-serif" fill="#4f2f00">RECOVERY</text>
+
+  <text x="112" y="430" font-size="26" font-family="Segoe UI, Arial, sans-serif" fill="#ffffff">Sensor Graphs • Decision Agents • Map Intelligence • Supabase Logs</text>
+
+  <g transform="translate(880 88)">
+    <rect x="0" y="0" width="320" height="464" rx="34" fill="#0f1e29" stroke="#9ce9ff" stroke-opacity="0.6" stroke-width="3"/>
+    <rect x="24" y="40" width="272" height="56" rx="14" fill="#ff5f63" opacity="0.9"/>
+    <text x="42" y="76" font-size="26" font-weight="700" font-family="Segoe UI, Arial, sans-serif" fill="#ffffff">THEFT DETECTED</text>
+
+    <rect x="24" y="118" width="272" height="102" rx="14" fill="#123247"/>
+    <text x="42" y="154" font-size="21" font-family="Segoe UI, Arial, sans-serif" fill="#c9f3ff">Temporal confidence: 0.91</text>
+    <text x="42" y="188" font-size="21" font-family="Segoe UI, Arial, sans-serif" fill="#c9f3ff">Situation: VERIFIED_SNATCH</text>
+
+    <rect x="24" y="242" width="272" height="82" rx="14" fill="#174a61"/>
+    <text x="42" y="276" font-size="21" font-family="Segoe UI, Arial, sans-serif" fill="#ecfeff">Commander: containment ON</text>
+    <text x="42" y="306" font-size="21" font-family="Segoe UI, Arial, sans-serif" fill="#ecfeff">BEN: high urgency update</text>
+
+    <rect x="24" y="344" width="126" height="72" rx="12" fill="#16b87f"/>
+    <text x="50" y="387" font-size="22" font-weight="700" font-family="Segoe UI, Arial, sans-serif" fill="#07281f">LOCK</text>
+    <rect x="170" y="344" width="126" height="72" rx="12" fill="#5da8ff"/>
+    <text x="188" y="387" font-size="22" font-weight="700" font-family="Segoe UI, Arial, sans-serif" fill="#072141">SHARE</text>
+  </g>
+</svg>

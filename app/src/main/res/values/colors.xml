@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Samsung inspired One UI palette -->
+    <color name="oneui_primary">#0C57F7</color>
+    <color name="oneui_primary_dark">#0047DF</color>
+    <color name="oneui_primary_light">#5C86FF</color>
+    <color name="oneui_primary_container">#DCE8FF</color>
+
+    <color name="oneui_secondary">#00A297</color>
+    <color name="oneui_secondary_container">#C5F1EC</color>
+
+    <color name="oneui_alert">#FF7A00</color>
+    <color name="oneui_alert_light">#FFD9B0</color>
+    <color name="oneui_alert_dark">#C95A00</color>
+
+    <color name="oneui_success">#2B9A55</color>
+    <color name="oneui_success_light">#CCF0D8</color>
+
+    <color name="oneui_error">#E5484D</color>
+    <color name="oneui_error_dark">#B63236</color>
+    <color name="oneui_error_light">#FFD3D5</color>
+
+    <color name="oneui_bg_primary">#F3F5FB</color>
+    <color name="oneui_bg_secondary">#ECEFF7</color>
+    <color name="oneui_bg_tertiary">#E4E8F2</color>
+    <color name="oneui_surface">#FFFFFF</color>
+    <color name="oneui_surface_alt">#F8FAFF</color>
+
+    <color name="oneui_text_primary">#161A22</color>
+    <color name="oneui_text_secondary">#5C667A</color>
+    <color name="oneui_text_tertiary">#8891A4</color>
+
+    <color name="oneui_divider">#D7DDE9</color>
+    <color name="oneui_border">#CCD5E5</color>
+    <color name="oneui_shadow_light">#17000000</color>
+    <color name="oneui_nav_selected_bg">#DCE8FF</color>
+    <color name="oneui_nav_unselected">#6C778D</color>
+    <color name="oneui_chip_high">#EA4E52</color>
+    <color name="oneui_chip_medium">#FF9B1A</color>
+    <color name="oneui_chip_low">#36A45D</color>
+
+    <!-- Legacy compatibility -->
+    <color name="primary_blue">#0C57F7</color>
+    <color name="primary_dark_blue">#0047DF</color>
+    <color name="alert_red">#E5484D</color>
+    <color name="dark_red">#B63236</color>
+    <color name="red">#FF7A00</color>
+    <color name="success_green">#2B9A55</color>
+    <color name="warning_orange">#FF9B1A</color>
+    <color name="white">#FFFFFF</color>
+    <color name="gray">#687287</color>
+    <color name="light_gray">#E9EDF6</color>
+    <color name="text_dark">#161A22</color>
+    <color name="text_light">#5C667A</color>
+    <color name="status_bar_gray">#F3F5FB</color>
+
+    <!-- Material 3 (mapped to OneUI) -->
+    <color name="md_theme_primary">#0C57F7</color>
+    <color name="md_theme_primary_container">#DCE8FF</color>
+    <color name="md_theme_secondary">#00A297</color>
+    <color name="md_theme_secondary_container">#C5F1EC</color>
+    <color name="md_theme_tertiary">#FF7A00</color>
+    <color name="md_theme_tertiary_container">#FFD9B0</color>
+    <color name="md_theme_error">#E5484D</color>
+    <color name="md_theme_error_container">#FFD3D5</color>
+    <color name="md_theme_surface">#FFFFFF</color>
+    <color name="md_theme_outline">#CCD5E5</color>
+    <color name="md_theme_outline_variant">#D7DDE9</color>
+</resources>

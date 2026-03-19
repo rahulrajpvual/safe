@@ -1,0 +1,49 @@
+<svg width="1280" height="520" viewBox="0 0 1280 520" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">SafePocket Architecture Overview</title>
+  <desc id="desc">Architecture flow from sensor loop to agents and response channels.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d1720"/>
+      <stop offset="100%" stop-color="#133248"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="520" fill="url(#bg)"/>
+
+  <rect x="46" y="182" width="182" height="124" rx="14" fill="#2db9ff"/>
+  <text x="74" y="236" font-size="24" font-family="Segoe UI, Arial, sans-serif" fill="#072033">Sensors</text>
+  <text x="72" y="266" font-size="20" font-family="Segoe UI, Arial, sans-serif" fill="#072033">Accel + Gyro</text>
+
+  <rect x="284" y="152" width="236" height="184" rx="14" fill="#18c98f"/>
+  <text x="316" y="218" font-size="24" font-family="Segoe UI, Arial, sans-serif" fill="#04271c">Temporal Detector</text>
+  <text x="316" y="252" font-size="20" font-family="Segoe UI, Arial, sans-serif" fill="#04271c">Window Features</text>
+  <text x="316" y="282" font-size="20" font-family="Segoe UI, Arial, sans-serif" fill="#04271c">Confidence + Novelty</text>
+
+  <rect x="578" y="114" width="280" height="110" rx="14" fill="#ffd166"/>
+  <text x="610" y="162" font-size="24" font-family="Segoe UI, Arial, sans-serif" fill="#4b3000">Commander Agent</text>
+  <text x="610" y="194" font-size="20" font-family="Segoe UI, Arial, sans-serif" fill="#4b3000">Containment Decisions</text>
+
+  <rect x="578" y="252" width="280" height="110" rx="14" fill="#f6a6ff"/>
+  <text x="610" y="300" font-size="24" font-family="Segoe UI, Arial, sans-serif" fill="#4c1e54">BEN Agent</text>
+  <text x="610" y="332" font-size="20" font-family="Segoe UI, Arial, sans-serif" fill="#4c1e54">Situation Intelligence</text>
+
+  <rect x="914" y="78" width="318" height="114" rx="14" fill="#72d0ff"/>
+  <text x="946" y="126" font-size="24" font-family="Segoe UI, Arial, sans-serif" fill="#08283e">Alert Channels</text>
+  <text x="946" y="158" font-size="20" font-family="Segoe UI, Arial, sans-serif" fill="#08283e">Twilio + Live Updates</text>
+
+  <rect x="914" y="214" width="318" height="114" rx="14" fill="#8fe8c7"/>
+  <text x="946" y="262" font-size="24" font-family="Segoe UI, Arial, sans-serif" fill="#083126">Map + Community</text>
+  <text x="946" y="294" font-size="20" font-family="Segoe UI, Arial, sans-serif" fill="#083126">Risk Zones + Broadcast</text>
+
+  <rect x="914" y="350" width="318" height="114" rx="14" fill="#ffb37a"/>
+  <text x="946" y="398" font-size="24" font-family="Segoe UI, Arial, sans-serif" fill="#522500">Supabase Dataset</text>
+  <text x="946" y="430" font-size="20" font-family="Segoe UI, Arial, sans-serif" fill="#522500">motion_signatures</text>
+
+  <g fill="none" stroke="#d4f7ff" stroke-width="4" stroke-linecap="round">
+    <path d="M228 244 L284 244"/>
+    <path d="M520 244 L578 170"/>
+    <path d="M520 244 L578 306"/>
+    <path d="M858 170 L914 136"/>
+    <path d="M858 306 L914 272"/>
+    <path d="M520 292 L914 406"/>
+  </g>
+</svg>

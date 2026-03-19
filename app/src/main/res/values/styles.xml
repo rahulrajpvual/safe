@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Samsung OneUI Theme -->
+<resources>
+
+    <!-- Base OneUI Theme -->
+    <style name="Theme.SafePocket" parent="Theme.Material3.Light.NoActionBar">
+        <!-- OneUI Colors -->
+        <item name="colorPrimary">@color/oneui_primary</item>
+        <item name="colorPrimaryContainer">@color/oneui_primary_container</item>
+        <item name="colorSecondary">@color/oneui_secondary</item>
+        <item name="colorSecondaryContainer">@color/oneui_secondary_container</item>
+        <item name="colorTertiary">@color/oneui_alert</item>
+        <item name="colorTertiaryContainer">@color/oneui_alert_light</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSurface">@color/oneui_surface</item>
+        <item name="colorSurfaceVariant">@color/oneui_surface_alt</item>
+        <item name="colorOutline">@color/oneui_border</item>
+        <item name="colorError">@color/oneui_error</item>
+        <item name="colorOnError">@color/white</item>
+        <item name="android:statusBarColor">@color/oneui_bg_primary</item>
+        <item name="android:navigationBarColor">@color/oneui_surface</item>
+        <item name="android:windowLightStatusBar">true</item>
+
+        <!-- Text Appearance -->
+        <item name="android:textColorPrimary">@color/oneui_text_primary</item>
+        <item name="android:textColorSecondary">@color/oneui_text_secondary</item>
+
+        <!-- UI Elements -->
+        <item name="android:windowBackground">@color/oneui_bg_primary</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowActionBar">false</item>
+    </style>
+
+    <!-- Full Screen Alert Theme -->
+    <style name="Theme.SafePocket.FullScreen">
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowActionBar">false</item>
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+        <item name="android:statusBarColor">@color/oneui_error_dark</item>
+        <item name="android:navigationBarColor">@color/oneui_error_dark</item>
+    </style>
+
+    <!-- OneUI Button Style -->
+    <style name="OneUIButton" parent="Widget.Material3.Button">
+        <item name="cornerRadius">26dp</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="backgroundTint">@color/oneui_primary</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:minHeight">52dp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:paddingLeft">22dp</item>
+        <item name="android:paddingRight">22dp</item>
+    </style>
+
+    <!-- OneUI Card Style -->
+    <style name="OneUICard" parent="Widget.Material3.CardView.Elevated">
+        <item name="cardElevation">0dp</item>
+        <item name="cardCornerRadius">24dp</item>
+        <item name="cardBackgroundColor">@color/oneui_surface</item>
+    </style>
+
+    <!-- Text Styles -->
+    <style name="OneUIHeadline1">
+        <item name="android:textSize">34sp</item>
+        <item name="android:letterSpacing">-0.01</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/oneui_text_primary</item>
+    </style>
+
+    <style name="OneUIHeadline2">
+        <item name="android:textSize">26sp</item>
+        <item name="android:letterSpacing">-0.01</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/oneui_text_primary</item>
+    </style>
+
+    <style name="OneUIBody1">
+        <item name="android:textSize">17sp</item>
+        <item name="android:textColor">@color/oneui_text_primary</item>
+    </style>
+
+    <style name="OneUIBody2">
+        <item name="android:textSize">15sp</item>
+        <item name="android:textColor">@color/oneui_text_secondary</item>
+    </style>
+
+    <style name="OneUICaption">
+        <item name="android:textSize">13sp</item>
+        <item name="android:letterSpacing">0.01</item>
+        <item name="android:textColor">@color/oneui_text_tertiary</item>
+    </style>
+
+</resources>
